@@ -1,0 +1,8 @@
+[
+  { "id": 1, "servicio": "Desarrollo de sitio web", "categoria": "Web", "descripcion": "Diseño y construcción de sitios corporativos" },
+  { "id": 2, "servicio": "Mantenimiento web", "categoria": "Web", "descripcion": "Actualización de contenidos y corrección de errores" },
+  { "id": 3, "servicio": "Hosting y dominio", "categoria": "Infraestructura", "descripcion": "Alojamiento, renovación de dominio y certificados SSL" },
+  { "id": 4, "servicio": "Soporte de correo", "categoria": "Soporte", "descripcion": "Configuración de cuentas y solución de problemas de correo" },
+  { "id": 5, "servicio": "Soporte técnico remoto", "categoria": "Soporte", "descripcion": "Asistencia a distancia para equipos y software" },
+  { "id": 6, "servicio": "Respaldo de datos", "categoria": "Infraestructura", "descripcion": "Copias de seguridad programadas y recuperación" }
+]

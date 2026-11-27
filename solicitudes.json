@@ -1,0 +1,8 @@
+[
+  { "codigo": "TI-1001", "titulo": "Sitio web no carga", "categoria": "Error en sitio", "estado": "En proceso", "actualizacion": "2026-11-20" },
+  { "codigo": "TI-1002", "titulo": "Cambiar banner de inicio", "categoria": "Cambio en sitio", "estado": "Asignada", "actualizacion": "2026-11-21" },
+  { "codigo": "TI-1003", "titulo": "Renovar dominio", "categoria": "Hosting / dominio", "estado": "Resuelta", "actualizacion": "2026-11-18" },
+  { "codigo": "TI-1004", "titulo": "No llegan los correos", "categoria": "Soporte técnico", "estado": "Pendiente de información", "actualizacion": "2026-11-22" },
+  { "codigo": "TI-1005", "titulo": "Cotizar tienda en línea", "categoria": "Consulta comercial", "estado": "Recibida", "actualizacion": "2026-11-24" },
+  { "codigo": "TI-1006", "titulo": "Formulario de contacto caído", "categoria": "Error en sitio", "estado": "Cerrada", "actualizacion": "2026-11-15" }
+]
